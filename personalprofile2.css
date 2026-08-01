@@ -1,0 +1,64 @@
+body {
+    background-color: beige;
+    margin: 10px;
+    padding: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: 3px solid rgb(139, 220, 230);
+}
+
+header {
+    background-color: aqua;
+    padding: 10px;
+    color: rgb(12, 12, 234);
+    text-align: center;
+    border-radius: 10px;
+}
+
+.profile {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.profile img {
+    border-radius: 50%;
+}
+
+.box {
+    background-color: rgb(0, 255, 238);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    color: rgb(21, 57, 201);
+}
+
+h2 {
+    color: blue;
+    box-shadow: 1px 1px 3px gray;
+}
+
+footer {
+    background-color: antiquewhite;
+    color: brown;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+    color: blanchedalmond;
+}
+.box table{
+    width: 100px;
+    border: 1px solid greenyellow;
+    padding: 5px;
+}
+td{
+    border: 5px solid skyblue;
+    background-color: beige;
+}
+th{
+    background-color: gray;
+    color: white;
+    padding: 10px;
+}
